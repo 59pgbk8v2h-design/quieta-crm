@@ -1,6 +1,6 @@
 "use server";
 import { revalidatePath } from "next/cache";
-import { admin, db } from "@/lib/supabase";
+import { db } from "@/lib/supabase";
 import { cleanCriteria, type Criteria } from "@/lib/criteria";
 
 export async function countSegment(criteria: Criteria) {
@@ -13,12 +13,11 @@ export async function saveSegment(name: string, description: string, criteria: C
   const n = name.trim().slice(0, 80);
   if (!n) return { error: "Give the segment a name." };
   // Only the definition is stored. Re-opening it re-runs the rule against today's data.
-  const { data, error } = await admin()
-    .from("segment")
-    .insert({ name: n, description: description.trim().slice(0, 300) || null, criteria: cleanCriteria(criteria) })
-    .select("segment_id")
-    .single();
+  // save_segment() is a narrow database function: the public key cannot write to any table directly.
+  const { data, error } = await db().rpc("save_segment", {
+    p_name: n, p_description: description.trim().slice(0, 300), p_criteria: cleanCriteria(criteria),
+  });
   if (error) return { error: error.message };
   revalidatePath("/segments");
-  return { id: data.segment_id as number };
+  return { id: data as number };
 }

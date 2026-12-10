@@ -70,10 +70,11 @@ the quiz so quiz people can be linked to stall buyers, and a scheduled daily run
 ## Run it yourself
 
 1. Create a free Supabase project. In the SQL editor run `supabase/setup_all.sql` (schema, functions, seed data, segments, then one resolution run).
-2. `cp .env.example .env.local` and fill in the project URL and keys (Project Settings → API). Never commit `.env.local`.
-3. `npm install && npm run dev`. Deploy by importing the repo in Vercel and adding the same three variables.
+2. `cp .env.example .env.local` and fill in the project URL and the anon (publishable) key from Project Settings → API. Never commit `.env.local`.
+3. `npm install && npm run dev`. Deploy by importing the repo in Vercel and adding the same two variables.
 4. Change the data: `python3 data/generate.py && python3 scripts/build_seed.py && ./scripts/build_setup.sh`.
 5. Check the rule against the ground truth without any server: `node scripts/test_db.mjs`.
 
-Stack: Next.js 16 (App Router, TypeScript, Tailwind) · Supabase Postgres · Vercel. Row Level Security is on: the public site can only
-read; saving a segment and re-running resolution use the service role key on the server.
+Stack: Next.js 16 (App Router, TypeScript, Tailwind) · Supabase Postgres · Vercel. Row Level Security is on: the public key can only
+read. The two writes (save a segment, re-run resolution) go through narrow `security definer` functions in
+`supabase/08_write_api.sql`, so no secret key lives on the web server.

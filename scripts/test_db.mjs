@@ -6,7 +6,7 @@ import fs from "node:fs";
 
 const db = new PGlite();
 await db.exec("create role anon; create role authenticated; create role service_role;");
-for (const f of ["01_schema", "02_normalise", "03_resolve", "04_views", "05_security", "06_seed", "07_segments"]) {
+for (const f of ["01_schema", "02_normalise", "03_resolve", "04_views", "05_security", "06_seed", "07_segments", "08_write_api"]) {
   await db.exec(fs.readFileSync(`supabase/${f}.sql`, "utf8"));
 }
 const run1 = (await db.query("select resolve_identities() r")).rows[0].r;
