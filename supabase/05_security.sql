@@ -18,3 +18,12 @@ end $$;
 alter view v_src_rows    set (security_invoker = on);
 alter view contact_360   set (security_invoker = on);
 alter view data_quality  set (security_invoker = on);
+
+-- Explicit grants (newer Supabase projects do not expose new tables to the API automatically).
+grant usage on schema public to anon, authenticated, service_role;
+grant select on all tables in schema public to anon, authenticated;
+grant all on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to service_role;
+grant execute on all functions in schema public to anon, authenticated, service_role;
+-- resolve_identities writes, so only the server may call it
+revoke execute on function resolve_identities() from anon, authenticated, public;

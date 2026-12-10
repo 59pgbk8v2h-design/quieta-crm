@@ -5,7 +5,7 @@ import { PGlite } from "@electric-sql/pglite";
 import fs from "node:fs";
 
 const db = new PGlite();
-await db.exec("create role anon; create role authenticated;");
+await db.exec("create role anon; create role authenticated; create role service_role;");
 for (const f of ["01_schema", "02_normalise", "03_resolve", "04_views", "05_security", "06_seed", "07_segments"]) {
   await db.exec(fs.readFileSync(`supabase/${f}.sql`, "utf8"));
 }
