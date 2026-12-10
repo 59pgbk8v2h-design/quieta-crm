@@ -1,0 +1,503 @@
+order_id,customer_name,email,phone,ordered_at,product,qty,amount_eur,shipping_city,accepts_marketing,sms_optin
+W-10580,Elena Martín,,0034608290229,2026-08-07 16:09,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11156,Mario Pérez,mario.perez6@example.net,612-469-315,2024-12-23 17:26,Ritual Kit,1,69.00,Madrid,false,false
+W-10141,carmen rodríguez,CARMEN.RODRIGUEZ@EXAMPLE.COM,727 849 818,2025-08-06 12:33,Slow Body Oil 100 ml,1,34.00,Barcelona,false,false
+W-10552,Marcos Martínez,marcos.martinez@example.org,,2026-01-06 11:09,Unplug Shower Oil 200 ml,1,19.00,Getafe,true,false
+W-11183,Ruben Jimenez, ruben.jimenez@mail.example,639597965,2026-10-09 10:32,Ritual Kit,1,69.00,Bilbao,false,false
+W-10206,Óscar Núñez,Oscar.nunez@example.net,683-123-076,2025-07-03 14:48,Ritual Kit,1,69.00,Madrid,false,false
+W-10904,ELENA RAMOS,elena.ramos@example.org,711 919 507,2025-06-05 14:26,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10025,ANDREA DÍAZ,,744 798 030,2026-12-04 09:02,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10991,Laura Santos, laura.santos@correo.example,736754454,2026-06-13 22:55,Ritual Kit,1,69.00,Barcelona,false,false
+W-10453,noelia rodríguez,noelia.rodriguez@correo.example,640-117-033,2026-02-25 20:16,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-11005,LUCÍA MORENO,lucia.moreno43@example.org,,2024-09-02 13:34,Ritual Kit,1,69.00,Madrid,false,false
+W-11149,Miriam Vázquez,Miriam.vazquez@mail.example,+34 760 83 19 07,2025-07-22 20:18,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-10606,Ainhoa Alonso,AINHOA.ALONSO@CORREO.EXAMPLE,+34 754 49 34 58,2026-04-20 22:32,Unplug Shower Oil 200 ml,1,19.00,Sevilla,true,false
+W-10698,Adrián  Ruiz,ADRIAN.RUIZ@EXAMPLE.COM,617-144-068,2026-04-09 22:36,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10164,Alvaro Vazquez,alvaro.vazquez@example.net,733 183 463,2026-10-03 17:34,Off-Switch Mist 50 ml,1,16.00,Getafe,true,true
+W-11000,cristina díaz, cristina.diaz@example.com,,2026-06-04 17:02,Night Balm 50 ml,1,28.00,Pozuelo de Alarcón,false,false
+W-10809,Carmen Martínez,carmen.martinez62@example.net,0034744883078,2026-03-09 14:53,Night Balm 50 ml,2,56.00,Madrid,false,false
+W-10406,Rocio Ruiz,,701 018 773,2026-07-07 23:04,Night Balm 50 ml,1,28.00,Madrid,false,true
+W-10625,Adrián Rubio,ADRIAN.RUBIO@EXAMPLE.COM,603 089 709,2026-07-29 19:54,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,true,false
+W-10115,Inés Martínez, ines.martinez@mail.example,0034730464274,2026-03-01 19:48,Unplug Shower Oil 200 ml,1,19.00,Alcalá de Henares,false,false
+W-10071,TOMÁS DÍAZ,tomas.diaz@example.net,674-045-207,2026-05-28 08:42,Night Balm 50 ml,1,28.00,Málaga,false,false
+W-10378,Alba Medina,alba.medina@example.net,757478642,2026-11-18 22:58,Night Balm 50 ml,1,28.00,Valencia,false,true
+W-10293,RAQUEL CRUZ,,0034651966117,2026-01-08 19:57,Night Balm 50 ml,1,28.00,Barcelona,true,false
+W-10911,Nerea Rubio,NEREA.RUBIO77@CORREO.EXAMPLE,609-055-462,2024-11-08 08:45,Off-Switch Mist 50 ml,1,16.00,Valladolid,false,false
+W-11191,Rubén Jiménez,ruben.jimenez@mail.example,639597965,2026-11-05 09:50,Slow Body Oil 100 ml,1,34.00,Bilbao,false,false
+W-10478,Inés Gutiérrez,Ines.gutierrez@mail.example,700 928 503,2025-04-03 09:03,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10887,maría vázquez,maria.vazquez@example.org,0034643852900,2026-10-11 15:02,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-10032,INÉS MÉNDEZ,ines.mendez99@mail.example,766-470-215,2026-01-04 20:04,Unplug Shower Oil 200 ml,1,19.00,Valencia,false,true
+W-10786,paula hernández,Paula.hernandez88+shop@mail.example,670303182,2025-10-04 23:40,Unplug Shower Oil 200 ml,1,19.00,Valladolid,false,false
+W-10922,María Marín,Maria.marin@example.org,638 424 295,2025-12-21 20:52,Slow Body Oil 100 ml,1,34.00,Getafe,true,false
+W-11146,Pablo  Marín,PABLO.MARIN@CORREO.EXAMPLE,0034712960942,2026-10-24 16:21,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-11190,Rubén  Jiménez,Ruben.jimenez@mail.example,639597965,2026-10-28 14:49,Off-Switch Mist 50 ml,1,16.00,Bilbao,false,false
+W-10388,JULIA IGLESIAS,julia.iglesias@example.org ,+34 748 41 11 76,2026-03-08 12:00,Unplug Shower Oil 200 ml,2,38.00,Valencia,true,false
+W-11107,Ainhoa  Álvarez,AINHOA.ALVAREZ46@CORREO.EXAMPLE,616 604 197,2024-11-27 09:27,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10132,javier ramírez,javier.ramirez12@mail.example,+34 781 68 93 80,2026-08-15 14:11,Off-Switch Mist 50 ml,1,16.00,Madrid,true,true
+W-11215,Sergio Cortés,sergio.cortes@example.net,+34 637 53 23 88,2026-07-16 15:49,Ritual Kit,1,69.00,Pozuelo de Alarcón,false,true
+W-10036,Inés Méndez,Ines.mendez99@mail.example,766-470-215,2026-08-23 17:41,Night Balm 50 ml,2,56.00,Valencia,false,false
+W-11093,Óscar Moreno,oscar.moreno@example.net,+34 673 52 10 51,2025-09-24 10:03,Ritual Kit,1,69.00,Valencia,true,false
+W-10439,DANIEL MORENO,daniel.moreno4949.work@correo.example,732 359 770,2026-11-09 12:49,Ritual Kit,1,69.00,Madrid,false,true
+W-10560,MARCOS MARTÍNEZ,MARCOS.MARTINEZ@EXAMPLE.ORG,,2026-08-20 11:06,Night Balm 50 ml,1,28.00,Getafe,true,false
+W-11116,Natalia Gil,natalia.gil@example.com,661 389 334,2025-07-29 13:06,Night Balm 50 ml,1,28.00,Alcalá de Henares,true,false
+W-10568,Sergio Martín,SERGIO.MARTIN@EXAMPLE.NET,+34 748 77 87 98,2025-08-12 13:05,Ritual Kit,2,138.00,Valencia,true,false
+W-10470,óscar fernández,oscar.fernandez@example.com,639 172 690,2026-06-20 10:11,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10215,Oscar Nunez,oscar.nunez@example.net,683-123-076,2026-09-09 13:52,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-10198,Óscar Sanz,OSCAR.SANZ@MAIL.EXAMPLE,627 004 073,2026-08-07 11:51,Unplug Shower Oil 200 ml,1,19.00,Valladolid,true,false
+W-10720,Adrian Sanz,adrian.sanz@example.com,,2025-11-19 11:36,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10536,Sofía Iglesias,sofia.iglesias@mail.example,779 429 312,2024-12-31 09:22,Ritual Kit,1,69.00,Madrid,false,true
+W-11221,Raquel Méndez,raquel.mendez86@mail.example,+34 768 51 25 00,2026-01-02 11:06,Ritual Kit,1,69.00,Madrid,true,false
+W-10212,Óscar Núñez, oscar.nunez at example.net,683-123-076,2025-12-14 22:05,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10889,Javier Castro, javier.castro@mail.example,+34 774 22 72 40,2026-11-24 15:45,Slow Body Oil 100 ml,1,34.00,Zaragoza,true,false
+W-10762,RAQUEL SUÁREZ,raquel.suarez@example.org,,2026-10-21 23:30,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10317,Victoria González,victoria.gonzalez@example.com,722778482,2025-12-30 13:35,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10839,íñigo hernández,inigo.hernandez45@mail.example,,2026-01-31 19:00,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10649,Sara Prieto,sara.prieto@correo.example ,0034781562699,2026-11-22 13:31,Ritual Kit,1,69.00,Alcalá de Henares,true,false
+W-10424,Rubén Domínguez,ruben.dominguez@example.org ,,2026-09-03 22:30,Unplug Shower Oil 200 ml,1,19.00,Barcelona,true,false
+W-10713,Beatriz Gómez, beatriz.gomez27@mail.example,713 323 615,2026-01-06 17:16,Unplug Shower Oil 200 ml,1,19.00,Zaragoza,true,true
+W-10750,Elena Iglesias,elena.iglesias@example.org,+34 792 39 74 04,2026-10-31 14:00,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-11167,Nerea Domínguez,nerea.dominguez@mail.example,,2026-02-10 11:17,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10268,NEREA GUTIÉRREZ,NEREA.GUTIERREZ@MAIL.EXAMPLE,,2026-11-13 13:35,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10844,Hugo Delgado,Hugo.delgado@correo.example,755-700-315,2024-09-17 18:21,Slow Body Oil 100 ml,1,34.00,Málaga,false,true
+W-10937,Nerea Romero,NEREA.ROMERO@EXAMPLE.NET,665-828-367,2026-11-03 20:04,Ritual Kit,2,138.00,Barcelona,false,true
+W-10775,Pablo Navarro,pablo.navarro@example.net,,2026-07-20 17:20,Ritual Kit,1,69.00,Valencia,true,false
+W-10843,Hugo Vázquez,hugo.vazquez@example.org,678385160,2026-01-30 20:19,Slow Body Oil 100 ml,1,34.00,Getafe,true,false
+W-10427,DANIEL MORENO,daniel.moreno19@example.org,732 359 770,2024-09-22 11:47,Ritual Kit,1,69.00,Madrid,false,false
+W-10188,PATRICIA DOMÍNGUEZ,PATRICIA.DOMINGUEZ94@CORREO.EXAMPLE,780-492-133,2025-12-09 09:39,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,true
+W-11026,ANDRÉS MARÍN,Andres.marin@example.org,0034679692361,2025-07-31 09:40,Slow Body Oil 100 ml,2,68.00,Madrid,true,false
+W-11104,Ainhoa Álvarez,AINHOA.ALVAREZ46@CORREO.EXAMPLE,616 604 197,2024-10-21 22:44,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10295,maría torres,maria.torres@mail.example,713-746-269,2025-05-28 13:32,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10550,Ainhoa Marín,ainhoa.marin@example.com,,2026-08-30 09:33,Ritual Kit,1,69.00,Alcalá de Henares,false,false
+W-10521,Laura Guerrero,laura.guerrero68@mail.example,+34 759 89 48 17,2026-05-01 16:38,Ritual Kit,2,138.00,Madrid,false,false
+W-10220,Miriam López,miriam.lopez@example.org,+34 787 59 11 15,2026-01-04 13:54,Night Balm 50 ml,1,28.00,Valencia,false,false
+W-10089,Marta Ruiz,marta.ruiz42@mail.example,0034669207936,2026-01-16 12:33,Unplug Shower Oil 200 ml,1,19.00,Pozuelo de Alarcón,true,true
+W-10952,Pablo Jiménez,pablo.jimenez@example.com ,,2026-04-04 17:45,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10848,Hugo Delgado,hugo.delgado2660.work@example.org,755-700-315,2025-06-30 13:17,Ritual Kit,1,69.00,Málaga,false,true
+W-10376,Silvia Ramírez, silvia.ramirez82@example.org,699-796-248,2025-09-30 23:00,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10969,Miriam Ortiz,miriam.ortiz@correo.example,623 953 327,2026-10-28 10:45,Ritual Kit,1,69.00,Madrid,true,true
+W-11170,Beatriz Diaz,BEATRIZ.DIAZ69@MAIL.EXAMPLE,,2026-05-25 21:39,Unplug Shower Oil 200 ml,2,38.00,Madrid,true,false
+W-11080,Pablo Muñoz,pablo.munoz@example.com,652-059-696,2026-08-12 13:29,Slow Body Oil 100 ml,1,34.00,Alcalá de Henares,true,false
+W-10608,Ainhoa  Alonso,ainhoa.alonso@correo.example ,+34 754 49 34 58,2026-10-12 22:53,Off-Switch Mist 50 ml,1,16.00,Sevilla,true,true
+W-10342,Ainhoa Pérez, ainhoa.perez+shop@correo.example,785 768 540,2026-02-17 20:43,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10758,RAQUEL SUÁREZ,RAQUEL.SUAREZ@EXAMPLE.ORG,,2026-03-11 16:10,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10083,Marcos Ramírez,Marcos.ramirez@example.com,766-614-177,2025-03-25 14:21,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,true
+W-11040,Raquel Moreno,raquel.moreno@correo.example,,2026-04-26 16:44,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10340,Ainhoa  Pérez,ainhoa.perez@correo.example,785 768 540,2025-03-27 09:39,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10312,andrés garcía,andres.garcia@example.net,,2026-06-24 11:40,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10421,RUBÉN DOMÍNGUEZ,ruben.dominguez@example.org,,2026-06-19 09:21,Slow Body Oil 100 ml,1,34.00,Barcelona,true,false
+W-10039,Laura  Gutiérrez,Laura.gutierrez@example.org,669 251 902,2025-11-02 22:59,Slow Body Oil 100 ml,1,34.00,Sevilla,false,false
+W-11143,Pablo Marín,Pablo.marin@correo.example,0034712960942,2026-01-08 15:01,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10303,íñigo alonso,Inigo.alonso@mail.example,,2025-05-24 18:50,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10897,Sara Navarro,SARA.NAVARRO5@EXAMPLE.NET,615-738-403,2026-10-29 15:11,Off-Switch Mist 50 ml,1,16.00,Barcelona,true,true
+W-10988,Laura Santos,laura.santos@correo.example,736754454,2026-03-04 09:33,Slow Body Oil 100 ml,2,68.00,Barcelona,false,true
+W-11172,Alba Moreno,alba.moreno@example.com,661-297-050,2026-05-30 09:59,Slow Body Oil 100 ml,2,68.00,Madrid,true,false
+W-10505,Carmen Ortega,Carmen.ortega@mail.example,0034635253546,2024-11-20 10:07,Unplug Shower Oil 200 ml,1,19.00,Sevilla,true,true
+W-10957,RUBÉN SANTOS,,+34 600 19 93 36,2025-11-23 22:21,Slow Body Oil 100 ml,1,34.00,Bilbao,true,true
+W-11019,Cristina Sánchez,cristina.sanchez@correo.example,0034676492480,2025-07-22 12:58,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10813,RAQUEL RODRÍGUEZ,RAQUEL.RODRIGUEZ@EXAMPLE.COM,734 874 134,2025-06-26 18:19,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10798,Mario Fernández,MARIO.FERNANDEZ@MAIL.EXAMPLE,,2026-11-02 15:04,Ritual Kit,1,69.00,Zaragoza,true,false
+W-10347,Nerea Prieto,nerea.prieto@example.net,0034772501258,2026-07-04 15:14,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10709,Iván  Domínguez,Ivan.dominguez@example.org,0034766953916,2026-12-03 15:47,Off-Switch Mist 50 ml,1,16.00,Valencia,false,false
+W-10152,Álvaro Vázquez,alvaro.vazquez@example.net,733 183 463,2025-01-12 10:05,Night Balm 50 ml,2,56.00,Getafe,true,false
+W-10224,MIRIAM LÓPEZ,miriam.lopez@example.org,+34 787 59 11 15,2026-11-26 23:03,Slow Body Oil 100 ml,1,34.00,Valencia,false,false
+W-10614,Miriam Cortés,miriam.cortes@example.com,628-260-494,2026-09-26 14:53,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10686,andrés rubio,andres.rubio@example.org,0034666133055,2026-02-13 12:57,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10080,Natalia Vázquez,natalia.vazquez@example.org,677 601 019,2024-12-12 20:53,Slow Body Oil 100 ml,1,34.00,Getafe,true,false
+W-10302,MARÍA TORRES,maria.torres@mail.example,713-746-269,2026-01-23 18:41,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10314,ANDRÉS GARCÍA,ANDRES.GARCIA@EXAMPLE.NET,,2026-09-09 22:30,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10794,Mario Fernández,Mario.fernandez@mail.example,,2025-12-12 09:52,Unplug Shower Oil 200 ml,1,19.00,Zaragoza,true,false
+W-10484,Noelia Suarez,Noelia.suarez@correo.example,+34 722 24 32 67,2025-12-08 14:21,Night Balm 50 ml,1,28.00,Alcalá de Henares,false,true
+W-11037,Raquel Moreno,RAQUEL.MORENO@CORREO.EXAMPLE,,2026-03-06 16:17,Ritual Kit,1,69.00,Madrid,true,false
+W-10404,DANIEL SERRANO, daniel.serrano@correo.example,,2026-12-03 16:23,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-11118,Marta Gomez,marta.gomez@example.net,0034761227862,2026-06-25 20:56,Unplug Shower Oil 200 ml,1,19.00,Málaga,true,false
+W-10702,Iván Domínguez,,0034766953916,2026-04-18 22:30,Unplug Shower Oil 200 ml,1,19.00,Valencia,false,false
+W-10011,Beatriz Prieto,BEATRIZ.PRIETO83@EXAMPLE.ORG,+34 700 29 75 79,2026-03-05 14:53,Ritual Kit,1,69.00,Barcelona,true,false
+W-10108,Andrea  Ortiz,,634-447-120,2026-11-19 11:47,Ritual Kit,1,69.00,Madrid,false,false
+W-10973,Irene Cano,irene.cano@example.org ,,2025-03-29 13:42,Slow Body Oil 100 ml,2,68.00,Getafe,true,false
+W-10257,Laura González,Laura.gonzalez@example.com,720171211,2026-05-08 14:40,Unplug Shower Oil 200 ml,2,38.00,Valladolid,false,false
+W-10043,Ruben Cruz,ruben.cruz54@example.com,665386280,2026-07-31 16:50,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10031,Inés Méndez,INES.MENDEZ99@MAIL.EXAMPLE,766-470-215,2025-08-17 18:53,Unplug Shower Oil 200 ml,1,19.00,Valencia,false,true
+W-10368,Laura Cortés,LAURA.CORTES@EXAMPLE.NET,,2025-01-03 13:45,Off-Switch Mist 50 ml,2,32.00,Madrid,false,false
+W-10586,Julia Martínez,julia.martinez@example.com,+34 649 34 10 23,2025-12-19 12:47,Slow Body Oil 100 ml,2,68.00,Madrid,false,false
+W-10659,elena guerrero,elena.guerrero@example.org,715 384 020,2025-07-27 17:07,Slow Body Oil 100 ml,2,68.00,Madrid,false,true
+W-10769,pablo navarro,PABLO.NAVARRO@EXAMPLE.NET,,2025-12-12 18:14,Night Balm 50 ml,1,28.00,Valencia,true,false
+W-10893,Inés  Hernández,INES.HERNANDEZ@MAIL.EXAMPLE,+34 705 10 51 01,2026-11-24 22:14,Slow Body Oil 100 ml,1,34.00,Zaragoza,false,false
+W-10817,Raquel Rodríguez,Raquel.rodriguez@example.com,734 874 134,2025-12-14 13:25,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10482,Inés Gutiérrez,ines.gutierrez@mail.example,700 928 503,2026-03-13 08:07,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10178,Lucía López,LUCIA.LOPEZ2@EXAMPLE.ORG,703935302,2025-12-05 21:45,Ritual Kit,1,69.00,Madrid,false,false
+W-10974,cristina ruiz,Cristina.ruiz@mail.example,,2024-09-04 19:36,Ritual Kit,1,69.00,Sevilla,true,false
+W-10926,ALBA RAMÍREZ,,0034768432883,2025-10-01 17:39,Ritual Kit,1,69.00,Getafe,true,false
+W-10174,Beatriz Pérez,BEATRIZ.PEREZ58@MAIL.EXAMPLE,+34 635 93 09 52,2025-09-30 17:12,Off-Switch Mist 50 ml,2,32.00,Madrid,false,false
+W-10624,Raquel Ortega,Raquel.ortega@correo.example,+34 760 87 56 55,2025-08-05 23:57,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-10290,Cristina Molina,Cristina.molina@correo.example,0034656026908,2025-05-14 12:43,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10066,Tomás Díaz,tomas.diaz@example.net,674-045-207,2025-07-14 12:37,Unplug Shower Oil 200 ml,1,19.00,Málaga,false,false
+W-10223,Miriam López,Miriam.lopez@example.org,+34 787 59 11 15,2026-07-05 09:04,Slow Body Oil 100 ml,1,34.00,Valencia,false,false
+W-10286,Cristina Molina,cristina.molina@correo.example,0034656026908,2025-04-26 23:45,Off-Switch Mist 50 ml,2,32.00,Madrid,false,false
+W-10195,Mario Cruz,mario.cruz14@example.com,,2025-12-01 12:36,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-11089,Ainhoa Lozano,AINHOA.LOZANO43@CORREO.EXAMPLE,+34 678 11 28 38,2024-10-31 22:13,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10265,Óscar Suárez,oscar.suarez18@example.org,690774443,2025-09-07 19:19,Ritual Kit,2,138.00,Zaragoza,true,false
+W-10351,Natalia  Cruz,Natalia.cruz82@example.com,,2025-08-14 16:40,Ritual Kit,1,69.00,Madrid,false,false
+W-10238,Álvaro García,Alvaro.garcia@example.net,0034732183552,2026-10-09 10:47,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10282,Jorge Cruz,jorge.cruz@example.net,602-463-414,2026-03-27 22:40,Off-Switch Mist 50 ml,2,32.00,Madrid,false,false
+W-10254,LAURA GONZÁLEZ,Laura.gonzalez@example.com,720171211,2025-02-10 14:26,Night Balm 50 ml,1,28.00,Valladolid,false,true
+W-11048,Paula Muñoz,paula.munoz83@example.com,+34 692 40 02 45,2025-11-25 16:26,Unplug Shower Oil 200 ml,1,19.00,Getafe,false,false
+W-10339,Ainhoa Pérez,Ainhoa.perez@correo.example,785 768 540,2025-01-02 17:23,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-11020,Cristina Sánchez,Cristina.sanchez@correo.example,0034676492480,2025-12-08 12:11,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-10143,CARMEN RODRÍGUEZ,carmen.rodriguez@example.com,727 849 818,2026-02-17 13:43,Unplug Shower Oil 200 ml,1,19.00,Barcelona,false,true
+W-10248,Laura Gonzalez,,720171211,2024-09-20 23:05,Night Balm 50 ml,1,28.00,Valladolid,false,false
+W-10266,ÓSCAR SUÁREZ,oscar.suarez18@example.org,690774443,2026-01-27 14:44,Unplug Shower Oil 200 ml,1,19.00,Zaragoza,true,false
+W-10631,Rubén Suárez,ruben.suarez@example.net,765-476-585,2025-05-09 08:23,Ritual Kit,1,69.00,Málaga,false,true
+W-10331,Hugo Iglesias,hugo.iglesias@mail.example,651 839 463,2025-05-22 18:27,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10985,Andrés  Santos,andres.santos27@example.com,,2025-03-04 18:47,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10670,Jorge Santos,jorge.santos@example.net,,2026-12-02 18:59,Slow Body Oil 100 ml,1,34.00,Zaragoza,true,false
+W-11023,Andrés Marín, andres.marin@example.org,0034679692361,2024-10-12 15:35,Ritual Kit,2,138.00,Madrid,true,false
+W-10855,Claudia Dominguez,claudia.dominguez@example.net,,2026-08-23 20:48,Ritual Kit,1,69.00,Madrid,true,false
+W-11117,NATALIA GIL,natalia.gil@example.com,661 389 334,2026-08-09 12:55,Night Balm 50 ml,1,28.00,Alcalá de Henares,true,false
+W-10329,Javier Álvarez,javier.alvarez88@example.com,0034621279497,2026-04-01 14:08,Unplug Shower Oil 200 ml,1,19.00,Málaga,true,false
+W-10474,Óscar Fernández,Oscar.fernandez@example.com,639 172 690,2026-06-21 23:10,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10668,Rocío Jiménez,rocio.jimenez@mail.example,,2026-11-27 17:20,Slow Body Oil 100 ml,2,68.00,Madrid,true,false
+W-10577,Elena Martín,elena.martin@correo.example ,0034608290229,2025-10-01 14:42,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11103,Raquel Santos,RAQUEL.SANTOS16@CORREO.EXAMPLE,,2024-12-30 20:24,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10822,Nerea Martín,NEREA.MARTIN@MAIL.EXAMPLE,,2026-05-23 23:20,Unplug Shower Oil 200 ml,1,19.00,Valladolid,true,false
+W-10764,Raquel Suárez, raquel.suarez@example.org,,2026-12-04 23:48,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10645,Ines Alonso,Ines.alonso@mail.example,,2026-05-28 12:57,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10963,Paula Sanchez,paula.sanchez@example.com,,2026-10-30 20:54,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-10467,Andrés Vázquez,Andres.vazquez98@example.net,649678453,2026-09-27 12:31,Off-Switch Mist 50 ml,1,16.00,Madrid,false,true
+W-10640,Ainhoa Iglesias,Ainhoa.iglesias24@correo.example,0034795984566,2026-02-14 12:18,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10464,Andrés Vázquez,andres.vazquez98@example.net ,649678453,2025-10-07 11:28,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-11123,IVÁN CASTILLO,IVAN.CASTILLO92@MAIL.EXAMPLE,610-074-400,2026-07-20 13:37,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10960,PAULA SÁNCHEZ,paula.sanchez@example.com,,2026-09-18 10:28,Ritual Kit,1,69.00,Madrid,false,false
+W-10396,Gonzalo Vázquez,Gonzalo.vazquez@example.net,,2025-04-16 08:36,Unplug Shower Oil 200 ml,2,38.00,Valencia,true,false
+W-10572,Elena Martín,elena.martin@correo.example,0034608290229,2024-11-01 21:41,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10390,marta méndez,marta.mendez@example.org,,2025-12-28 21:13,Night Balm 50 ml,1,28.00,Alcalá de Henares,false,false
+W-11163,Nerea Domínguez, nerea.dominguez@mail.example,,2025-07-03 10:13,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10603,AINHOA ALONSO,ainhoa.alonso@correo.example,+34 754 49 34 58,2026-03-06 21:02,Ritual Kit,1,69.00,Sevilla,true,false
+W-11140,Pablo Marin,pablo.marin@correo.example ,0034712960942,2025-12-09 19:15,Unplug Shower Oil 200 ml,2,38.00,Madrid,true,false
+W-10233,óscar muñoz,oscar.munoz@example.com,648 755 895,2026-06-17 10:50,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10517,LAURA GUERRERO,LAURA.GUERRERO68@MAIL.EXAMPLE,+34 759 89 48 17,2026-01-28 22:19,Ritual Kit,1,69.00,Madrid,false,true
+W-10494,Íñigo Serrano,inigo.serrano@example.org,0034655319450,2026-08-19 17:18,Off-Switch Mist 50 ml,1,16.00,Valladolid,false,true
+W-10834,Blanca Gutiérrez, blanca.gutierrez@correo.example,,2026-09-19 13:44,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,false,false
+W-10745,Elena Iglesias,elena.iglesias@example.org ,+34 792 39 74 04,2025-08-23 09:21,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10845,Hugo Delgado,hugo.delgado@correo.example ,755-700-315,2025-06-23 21:35,Ritual Kit,2,138.00,Málaga,false,false
+W-10564,Sergio Martín,sergio.martin@example.net,+34 748 77 87 98,2024-11-29 09:26,Slow Body Oil 100 ml,1,34.00,Valencia,true,true
+W-10243,Cristina Lozano,,+34 754 77 40 98,2025-07-03 14:55,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11012,Lucía Moreno,lucia.moreno43@example.org,,2026-03-19 08:12,Slow Body Oil 100 ml,2,68.00,Madrid,false,false
+W-10042,Rubén  Cruz, ruben.cruz54@example.com,665386280,2025-08-30 09:18,Ritual Kit,1,69.00,Madrid,false,false
+W-10355,Natalia Cruz, natalia.cruz82@example.com,,2026-09-10 19:52,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10836,TOMÁS ORTIZ,,774-574-115,2026-03-07 22:40,Slow Body Oil 100 ml,1,34.00,Sevilla,true,false
+W-10489,íñigo serrano,inigo.serrano@example.org,0034655319450,2025-09-07 13:48,Ritual Kit,1,69.00,Valladolid,false,false
+W-10872,Elena  Castillo,elena.castillo@example.com,,2025-03-27 18:48,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10675,Lucía  Suárez,LUCIA.SUAREZ@CORREO.EXAMPLE,,2026-02-19 11:13,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-11032,Andres Marin,andres.marin@example.org ,0034679692361,2026-08-09 13:59,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,true
+W-10537,Sofía  Iglesias,sofia.iglesias@mail.example,779 429 312,2026-03-12 20:05,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-10513,Laura Guerrero,LAURA.GUERRERO68@MAIL.EXAMPLE,+34 759 89 48 17,2025-06-06 16:03,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-11014,Lucia Moreno,lucia.moreno43@example.org,,2026-08-01 09:21,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-11171,Marta  Sánchez,marta.sanchez7408.work@example.org ,+34 638 20 09 72,2025-05-22 10:35,Ritual Kit,2,138.00,Madrid,false,false
+W-10760,Raquel Suárez,RAQUEL.SUAREZ@EXAMPLE.ORG,,2026-07-19 15:05,Ritual Kit,1,69.00,Madrid,false,false
+W-11061,Javier Santos,Javier.santos5091.work@correo.example,0034648374399,2025-05-26 09:01,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10415,Natalia Serrano,natalia.serrano@example.org,,2025-06-07 18:04,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10772,PABLO NAVARRO,pablo.navarro@example.net ,,2025-12-25 08:01,Off-Switch Mist 50 ml,1,16.00,Valencia,true,false
+W-10246,Cristina Lozano,CRISTINA.LOZANO@EXAMPLE.ORG,+34 754 77 40 98,2026-11-28 15:58,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-10067,Tomás Díaz,tomas.diaz@example.net,674-045-207,2026-03-23 23:21,Unplug Shower Oil 200 ml,2,38.00,Málaga,false,false
+W-11073,GONZALO DÍAZ,gonzalo.diaz@example.net,693-292-069,2026-08-23 21:06,Ritual Kit,1,69.00,Madrid,true,false
+W-11067,Gonzalo Díaz,Gonzalo.diaz@example.net,693-292-069,2025-02-18 17:00,Ritual Kit,1,69.00,Madrid,true,false
+W-11151,Miriam Vázquez,miriam.vazquez@mail.example,+34 760 83 19 07,2025-11-20 08:53,Slow Body Oil 100 ml,2,68.00,Madrid,false,false
+W-10452,Noelia Rodríguez,NOELIA.RODRIGUEZ@CORREO.EXAMPLE,640-117-033,2025-10-15 17:44,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10972,Irene Cano,irene.cano@example.org,,2024-11-27 20:43,Off-Switch Mist 50 ml,1,16.00,Getafe,true,false
+W-11198,Sara Gil,sara.gil@mail.example,,2025-10-10 21:03,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10362,Carmen  Núñez,carmen.nunez55@correo.example,658949397,2026-03-08 14:59,Night Balm 50 ml,1,28.00,Pozuelo de Alarcón,true,true
+W-10097,Raquel Romero,raquel.romero@example.com,606 858 943,2026-07-08 16:40,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10131,Sergio Cortés,sergio.cortes9936.work@correo.example ,+34 637 53 23 88,2026-08-25 15:49,Ritual Kit,1,69.00,Pozuelo de Alarcón,false,true
+W-10629,Maria Moreno,maria.moreno@example.org,,2026-04-21 12:51,Slow Body Oil 100 ml,1,34.00,Valencia,true,false
+W-10778,PABLO NAVARRO,pablo.navarro@example.net,,2026-08-04 11:03,Ritual Kit,1,69.00,Valencia,true,false
+W-10532,Sofía Iglesias,sofia.iglesias@mail.example,779 429 312,2024-10-26 12:55,Ritual Kit,1,69.00,Madrid,false,true
+W-10691,Andrés Rubio,andres.rubio@example.org,0034666133055,2026-03-20 16:14,Ritual Kit,1,69.00,Madrid,false,false
+W-10476,Natalia Navarro,natalia.navarro82@correo.example,797 843 789,2024-09-15 12:19,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10917,NEREA RUBIO, nerea.rubio77@correo.example,609-055-462,2026-12-09 10:13,Slow Body Oil 100 ml,2,68.00,Valladolid,false,false
+W-10502,Adrián Gil,Adrian.gil@example.org,+34 797 48 83 53,2025-07-14 21:47,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11090,Ainhoa Lozano,ainhoa.lozano43@correo.example,+34 678 11 28 38,2024-11-07 18:05,Off-Switch Mist 50 ml,1,16.00,Madrid,true,true
+W-10236,álvaro garcía, alvaro.garcia@example.net,0034732183552,2024-09-17 11:17,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10574,Elena Martín,,0034608290229,2025-09-26 12:55,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10320,Victoria González,victoria.gonzalez@example.com,722778482,2026-01-05 09:11,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10812,Blanca Rodríguez,Blanca.rodriguez38@example.org,605-772-085,2025-04-13 09:55,Ritual Kit,1,69.00,Málaga,false,false
+W-10121,Nerea Cortés,nerea.cortes51@example.net,0034748924538,2026-06-12 14:58,Night Balm 50 ml,1,28.00,Valencia,false,true
+W-11127,Íñigo Pérez,Inigo.perez@example.org,+34 700 36 76 07,2026-08-03 13:37,Ritual Kit,2,138.00,Madrid,false,false
+W-10146,Carmen Rodríguez,CARMEN.RODRIGUEZ@EXAMPLE.COM,727 849 818,2026-05-25 15:41,Unplug Shower Oil 200 ml,2,38.00,Barcelona,false,false
+W-10075,TOMÁS DÍAZ,tomas.diaz+shop@example.net,674-045-207,2026-09-02 09:23,Unplug Shower Oil 200 ml,1,19.00,Málaga,false,true
+W-10929,Irene Sanz,irene.sanz4926.work@example.org,734635425,2025-10-20 16:01,Slow Body Oil 100 ml,1,34.00,Málaga,true,false
+W-10158,Alvaro Vazquez,Alvaro.vazquez@example.net,733 183 463,2026-04-25 10:52,Off-Switch Mist 50 ml,1,16.00,Getafe,true,false
+W-11205,Natalia Santos,natalia.santos@example.net,794 754 485,2026-01-17 10:35,Night Balm 50 ml,1,28.00,Zaragoza,true,false
+W-10731,julia gonzález,julia.gonzalez90@example.com ,0034622101636,2026-10-13 20:26,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-11184,Ruben Jimenez,Ruben.jimenez@mail.example,639597965,2026-10-14 18:52,Unplug Shower Oil 200 ml,1,19.00,Bilbao,false,false
+W-10049,Mario  Cortés,mario.cortes@mail.example,0034734973551,2025-01-11 13:17,Night Balm 50 ml,1,28.00,Bilbao,true,false
+W-10329,Javier Álvarez,javier.alvarez88@example.com,0034621279497,2026-04-01 14:08,Unplug Shower Oil 200 ml,1,19.00,Málaga,true,false
+W-10134,Javier Ramírez,javier.ramirez12@mail.example ,+34 781 68 93 80,2026-08-21 13:06,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10894,Sara Navarro,SARA.NAVARRO5@EXAMPLE.NET,615-738-403,2026-05-18 23:07,Night Balm 50 ml,1,28.00,Barcelona,true,false
+W-10199,Óscar Núñez,oscar.nunez@example.net,683-123-076,2024-09-09 10:52,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10434,DANIEL MORENO,daniel.moreno19@example.org,732 359 770,2024-11-29 14:24,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10900,Sara Navarro,Sara.navarro5@example.net,615-738-403,2026-11-02 12:29,Unplug Shower Oil 200 ml,1,19.00,Barcelona,true,false
+W-10244,Cristina Lozano,cristina.lozano@example.org,+34 754 77 40 98,2026-06-18 14:50,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-10240,Hugo Blanco,hugo.blanco37@example.net,,2026-05-11 17:01,Unplug Shower Oil 200 ml,2,38.00,Pozuelo de Alarcón,true,false
+W-10526,Mario  Díaz,mario.diaz@example.org,,2025-01-01 08:26,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10111,Inés Martínez,ines.martinez@mail.example,0034730464274,2025-05-03 12:53,Unplug Shower Oil 200 ml,1,19.00,Alcalá de Henares,false,true
+W-10977,Cristina Ruiz,cristina.ruiz@mail.example ,,2026-06-22 15:25,Night Balm 50 ml,1,28.00,Sevilla,true,false
+W-10087,Marta Ruiz,marta.ruiz42@mail.example,0034669207936,2025-07-27 22:34,Unplug Shower Oil 200 ml,1,19.00,Pozuelo de Alarcón,true,false
+W-10612,Miriam Cortés, miriam.cortes@example.com,628-260-494,2025-11-25 17:14,Ritual Kit,1,69.00,Madrid,false,true
+W-10540,Maria Serrano,maria.serrano67@correo.example,749736323,2025-04-08 13:28,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-11201,Sara Gil,Sara.gil@mail.example,,2026-10-06 16:14,Ritual Kit,1,69.00,Madrid,true,false
+W-10119,Elena Muñoz,elena.munoz4852.work@mail.example,708 300 085,2026-08-06 10:33,Unplug Shower Oil 200 ml,1,19.00,Pozuelo de Alarcón,true,false
+W-10018,Andrea Díaz,Andrea.diaz@mail.example,744 798 030,2025-05-19 22:51,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-10291,Cristina Molina,cristina.molina@correo.example,0034656026908,2025-07-06 13:22,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-10203,ÓSCAR NÚÑEZ,oscar.nunez@example.net,683-123-076,2025-05-02 13:06,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10734,NOELIA GARCÍA,noelia.garcia@example.net,0034683754013,2026-07-07 21:49,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10493,ÍÑIGO SERRANO,,0034655319450,2026-01-30 20:05,Unplug Shower Oil 200 ml,1,19.00,Valladolid,false,false
+W-10372,Silvia Ramírez,SILVIA.RAMIREZ82@EXAMPLE.ORG,699-796-248,2025-09-18 20:34,Night Balm 50 ml,2,56.00,Madrid,true,false
+W-10879,Elena Castillo,elena.castillo@example.com,,2026-06-02 13:30,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10228,MARCOS GUTIÉRREZ,marcos.gutierrez@mail.example ,649435080,2026-05-15 15:01,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10524,MARIO DÍAZ,mario.diaz@example.org,,2024-09-03 10:56,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10448,NOELIA RODRÍGUEZ,noelia.rodriguez@correo.example,640-117-033,2025-08-25 23:34,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10716,adrián sanz,adrian.sanz@example.com ,,2025-05-07 10:57,Ritual Kit,1,69.00,Madrid,true,false
+W-11175,Andrea Iglesias,andrea.iglesias3248.work@correo.example,628-330-983,2025-11-28 16:20,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10920,Mario Cano,MARIO.CANO@CORREO.EXAMPLE,+34 665 00 64 48,2025-11-15 21:45,Ritual Kit,1,69.00,Madrid,false,false
+W-10736,Noelia García,noelia.garcia@example.net,0034683754013,2026-09-16 17:36,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10551,AINHOA MARÍN,ainhoa.marin@example.com,,2026-10-31 15:15,Slow Body Oil 100 ml,1,34.00,Alcalá de Henares,false,false
+W-10853,Hugo Delgado,hugo.delgado2660.work@example.org,755-700-315,2026-01-20 15:19,Unplug Shower Oil 200 ml,1,19.00,Málaga,false,true
+W-10425,María Navarro,maria.navarro@example.net ,,2025-01-12 11:32,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-11110,Marcos Marín, marcos.marin@correo.example,684 660 103,2026-08-01 12:48,Slow Body Oil 100 ml,1,34.00,Zaragoza,false,true
+W-10052,Mario Cortés,mario.cortes@mail.example,0034734973551,2025-07-26 08:09,Unplug Shower Oil 200 ml,1,19.00,Bilbao,true,false
+W-10655,ELENA GUERRERO,elena.guerrero@example.org,715 384 020,2025-07-21 13:16,Ritual Kit,1,69.00,Madrid,false,false
+W-10101,Raquel Romero,raquel.romero@example.com,606 858 943,2026-08-02 12:21,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-10334,HUGO IGLESIAS,HUGO.IGLESIAS5421.WORK@MAIL.EXAMPLE,651 839 463,2026-02-25 20:36,Slow Body Oil 100 ml,2,68.00,Madrid,true,true
+W-10902,Elena Ramos,elena.ramos@example.org,711 919 507,2025-02-17 19:41,Ritual Kit,1,69.00,Madrid,true,false
+W-11035,Andres Marin,andres.marin@example.org,0034679692361,2026-08-13 23:17,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,true
+W-10275,Jorge Cruz,jorge.cruz@example.net,602-463-414,2025-03-08 20:22,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10061,Mario Jimenez, mario.jimenez@correo.example,788 028 873,2026-06-21 11:48,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-10683,Javier Gutiérrez,javier.gutierrez90@example.org,,2026-01-19 20:55,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11130,Íñigo Pérez,inigo.perez9203.work@example.org,+34 700 36 76 07,2026-08-08 23:25,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10725,PABLO GUTIÉRREZ,Pablo.gutierrez@example.net,0034680194350,2026-06-10 09:12,Night Balm 50 ml,2,56.00,Madrid,true,false
+W-10007,Beatriz Prieto,beatriz.prieto83@example.org ,+34 700 29 75 79,2025-07-11 14:43,Slow Body Oil 100 ml,1,34.00,Barcelona,true,false
+W-11212,SARA RAMÍREZ,sara.ramirez@example.net,,2026-08-06 10:10,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10547,Ainhoa Marín,ainhoa.marin@example.com,,2025-12-11 12:38,Slow Body Oil 100 ml,1,34.00,Alcalá de Henares,false,false
+W-10326,Blanca Díaz,blanca.diaz@example.org,734 542 509,2026-10-15 09:27,Off-Switch Mist 50 ml,2,32.00,Madrid,true,true
+W-11126,Íñigo Pérez,inigo.perez@example.org,+34 700 36 76 07,2026-07-18 21:52,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-11224,Javier Santos,javier.santos@example.com,0034648374399,2025-04-16 09:01,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10261,Laura González,Laura.gonzalez@example.com,720171211,2026-07-19 10:20,Off-Switch Mist 50 ml,1,16.00,Valladolid,false,false
+W-10384,Inés Núñez, ines.nunez32@example.org,0034759072338,2025-01-08 10:06,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10685,DANIEL GARCÍA,Daniel.garcia@correo.example,664236897,2025-04-18 22:40,Slow Body Oil 100 ml,1,34.00,Sevilla,true,false
+W-11227,Marta  Sánchez,marta.sanchez@mail.example,+34 638 20 09 72,2025-04-12 10:35,Ritual Kit,2,138.00,Madrid,false,false
+W-10413,NATALIA SERRANO,natalia.serrano@example.org,,2025-01-17 11:15,Ritual Kit,1,69.00,Madrid,true,false
+W-10057,Mario Jiménez,,788 028 873,2026-04-01 11:37,Ritual Kit,1,69.00,Madrid,true,false
+W-10023,Andrea Diaz,andrea.diaz@mail.example,744 798 030,2026-05-16 21:03,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10673,Ainhoa Santos,ainhoa.santos@correo.example,,2025-05-31 23:57,Slow Body Oil 100 ml,2,68.00,Barcelona,true,false
+W-10435,Daniel Moreno,daniel.moreno4949.work@correo.example,732 359 770,2025-07-31 19:56,Ritual Kit,1,69.00,Madrid,false,false
+W-10402,DANIEL ÁLVAREZ,daniel.alvarez@example.org,,2025-05-25 22:03,Ritual Kit,1,69.00,Madrid,false,false
+W-10908,Elena Ramos,Elena.ramos@example.org,711 919 507,2026-03-30 23:26,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,true
+W-10757,RAQUEL SUÁREZ,raquel.suarez@example.org,,2025-08-11 20:04,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-11119,Iván Castillo,ivan.castillo92@mail.example ,610-074-400,2026-06-27 09:38,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10637,Ainhoa Iglesias,ainhoa.iglesias24@correo.example,0034795984566,2025-05-28 15:12,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10337,Ainhoa Pérez,ainhoa.perez@correo.example,785 768 540,2024-09-12 09:50,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10625,Adrián Rubio,ADRIAN.RUBIO@EXAMPLE.COM,603 089 709,2026-07-29 19:54,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,true,false
+W-10620,Marta Lozano,marta.lozano at example.com ,,2024-10-26 17:17,Unplug Shower Oil 200 ml,1,19.00,Málaga,true,false
+W-10800,Carmen Martínez,carmen.martinez62@example.net,0034744883078,2025-12-10 23:18,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10193,Mario Cruz,mario.cruz14@example.com,,2025-06-04 16:22,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10241,Hugo Blanco,Hugo.blanco37@example.net,,2026-09-02 11:51,Night Balm 50 ml,1,28.00,Pozuelo de Alarcón,true,false
+W-10137,CARMEN RODRÍGUEZ,carmen.rodriguez@example.com,727 849 818,2024-12-17 11:09,Unplug Shower Oil 200 ml,2,38.00,Barcelona,false,false
+W-11230,Andrea Iglesias,andrea.iglesias@mail.example,628-330-983,2025-10-19 16:20,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10727,JULIA GONZÁLEZ,julia.gonzalez90@example.com,0034622101636,2026-03-24 21:19,Ritual Kit,2,138.00,Madrid,false,false
+W-11017,Álvaro Rodríguez,alvaro.rodriguez@mail.example ,,2026-04-25 14:46,Unplug Shower Oil 200 ml,1,19.00,Valladolid,false,false
+W-10324,Blanca Díaz,,734 542 509,2026-08-21 16:42,Off-Switch Mist 50 ml,2,32.00,Madrid,true,false
+W-10014,Andrea Díaz,,744 798 030,2024-11-03 16:29,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10079,Carmen Jimenez,carmen.jimenez@example.com,,2025-04-08 09:08,Slow Body Oil 100 ml,1,34.00,Bilbao,true,false
+W-10149,Carmen Rodríguez,carmen.rodriguez@example.com ,727 849 818,2026-09-02 14:56,Unplug Shower Oil 200 ml,1,19.00,Barcelona,false,false
+W-10096,raquel romero,raquel.romero@example.com,606 858 943,2025-07-13 14:37,Ritual Kit,1,69.00,Madrid,false,false
+W-11133,Íñigo Pérez, inigo.perez9203.work@example.org,+34 700 36 76 07,2026-08-17 13:11,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-11194,Ruben Jimenez,,639597965,2026-11-21 16:39,Unplug Shower Oil 200 ml,1,19.00,Bilbao,false,false
+W-10646,Inés Alonso,Ines.alonso+shop@mail.example,,2026-10-14 20:48,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10795,MARIO FERNÁNDEZ, mario.fernandez at mail.example,,2026-10-25 21:56,Slow Body Oil 100 ml,1,34.00,Zaragoza,true,false
+W-10272,Jorge Cruz,JORGE.CRUZ@EXAMPLE.NET,602-463-414,2024-10-26 12:56,Ritual Kit,1,69.00,Madrid,false,false
+W-11218,Irene Sanz,irene.sanz@example.com,734635425,2025-09-10 16:01,Slow Body Oil 100 ml,1,34.00,Málaga,true,false
+W-10828,NEREA MARTÍN,Nerea.martin@mail.example,,2026-08-19 13:47,Slow Body Oil 100 ml,1,34.00,Valladolid,true,false
+W-10767,Jorge Ortega,,763 647 352,2025-11-13 21:12,Ritual Kit,1,69.00,Madrid,false,true
+W-10116,elena muñoz,elena.munoz@mail.example,708 300 085,2024-12-12 10:15,Ritual Kit,1,69.00,Pozuelo de Alarcón,true,true
+W-10788,Paula Lozano,paula.lozano@correo.example,,2026-06-26 13:14,Ritual Kit,2,138.00,Madrid,false,false
+W-10653,JAVIER FERNÁNDEZ,Javier.fernandez@example.com,725-640-183,2026-11-08 12:27,Ritual Kit,1,69.00,Bilbao,false,false
+W-11077,Irene Guerrero,IRENE.GUERRERO@MAIL.EXAMPLE,,2026-05-01 11:27,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10305,Inigo Alonso,inigo.alonso@mail.example,,2025-08-25 09:29,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-11065,Gonzalo Diaz, gonzalo.diaz@example.net,693-292-069,2024-09-01 19:10,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-11028,ANDRÉS MARÍN,ANDRES.MARIN@EXAMPLE.ORG,0034679692361,2026-06-17 15:51,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-11155,MIRIAM VÁZQUEZ,Miriam.vazquez@mail.example,+34 760 83 19 07,2026-05-16 10:13,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10966,Miriam Ortiz,miriam.ortiz@correo.example,623 953 327,2024-10-13 14:11,Night Balm 50 ml,2,56.00,Madrid,true,false
+W-10357,Natalia Cruz,Natalia.cruz82@example.com,,2026-12-08 16:01,Off-Switch Mist 50 ml,2,32.00,Madrid,false,false
+W-10278,Jorge Cruz,jorge.cruz@example.net,602-463-414,2025-05-30 21:57,Night Balm 50 ml,1,28.00,Madrid,false,true
+W-10981,Andrés Santos,andres.santos27@example.com,,2024-10-23 17:01,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10599,Ainhoa Alonso,Ainhoa.alonso@correo.example,+34 754 49 34 58,2024-10-27 18:18,Unplug Shower Oil 200 ml,1,19.00,Sevilla,true,false
+W-11058,Daniel Prieto,daniel.prieto@example.net ,0034705405327,2026-07-22 12:43,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,true,false
+W-10863,Claudia Domínguez,claudia.dominguez@example.net ,,2026-10-27 14:57,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10993,iván jiménez,IVAN.JIMENEZ@CORREO.EXAMPLE,797 977 165,2025-08-22 22:24,Unplug Shower Oil 200 ml,1,19.00,Sevilla,false,false
+W-11068,Gonzalo Díaz,gonzalo.diaz@example.net,693-292-069,2025-06-06 18:17,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11082,Miriam Hernández,,616-958-388,2025-11-23 21:50,Night Balm 50 ml,1,28.00,Valladolid,true,true
+W-10819,NEREA MARTÍN,nerea.martin@mail.example,,2026-04-07 10:54,Ritual Kit,1,69.00,Valladolid,true,false
+W-10965,Paula  Sánchez,paula.sanchez@example.com,,2026-11-25 14:57,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10456,Noelia Rodríguez,noelia.rodriguez@correo.example,640-117-033,2026-05-31 18:09,Slow Body Oil 100 ml,2,68.00,Madrid,true,false
+W-10932,ÍÑIGO GIL,inigo.gil@example.com,,2026-09-23 13:00,Ritual Kit,1,69.00,Madrid,false,false
+W-11165,Nerea Domínguez,nerea.dominguez@mail.example,,2025-08-22 21:37,Ritual Kit,1,69.00,Madrid,true,false
+W-10654,Íñigo Cano,Inigo.cano@example.net,722 968 570,2026-04-11 20:47,Ritual Kit,1,69.00,Madrid,false,false
+W-10308,ANDRÉS GARCÍA,andres.garcia@example.net,,2025-10-22 19:20,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10047,Raquel Morales,raquel.morales84@example.net,,2026-04-12 08:22,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-10483,nerea serrano,NEREA.SERRANO@EXAMPLE.COM,759486634,2026-08-29 21:31,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-10850,HUGO DELGADO,hugo.delgado2660.work@example.org,755-700-315,2025-12-05 09:27,Slow Body Oil 100 ml,1,34.00,Málaga,false,false
+W-10650,JAVIER FERNÁNDEZ,javier.fernandez@example.com,725-640-183,2026-06-11 11:20,Slow Body Oil 100 ml,1,34.00,Bilbao,false,false
+W-11078,Pablo Muñoz,pablo.munoz@example.com,652-059-696,2024-11-25 13:51,Unplug Shower Oil 200 ml,1,19.00,Alcalá de Henares,true,false
+W-10976,CRISTINA RUIZ,cristina.ruiz@mail.example,,2026-01-11 22:23,Night Balm 50 ml,1,28.00,Sevilla,true,false
+W-10041,Rubén Cruz,Ruben.cruz54@example.com,665386280,2025-01-19 19:21,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10747,Elena Iglesias,Elena.iglesias@example.org,+34 792 39 74 04,2025-11-06 14:02,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10498,Inés Garrido,ines.garrido@example.org,711-563-948,2024-10-01 23:38,Night Balm 50 ml,2,56.00,Madrid,true,false
+W-10676,Lucia Suarez,Lucia.suarez@correo.example,,2026-10-06 23:37,Ritual Kit,1,69.00,Madrid,true,false
+W-10181,Lucia Lopez,lucia.lopez2@example.org,703935302,2026-06-20 16:52,Ritual Kit,1,69.00,Madrid,false,true
+W-10486,Noelia Suárez,noelia.suarez@correo.example,+34 722 24 32 67,2026-03-03 21:05,Slow Body Oil 100 ml,1,34.00,Alcalá de Henares,false,false
+W-10913,nerea rubio,nerea.rubio77@correo.example ,609-055-462,2026-04-29 15:39,Slow Body Oil 100 ml,1,34.00,Valladolid,false,false
+W-10430,daniel moreno,daniel.moreno19@example.org,732 359 770,2024-10-11 10:38,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10387,Julia  Iglesias,julia.iglesias@example.org,+34 748 41 11 76,2025-09-13 11:27,Off-Switch Mist 50 ml,1,16.00,Valencia,true,false
+W-10063,Tomas Diaz,tomas.diaz@example.net,674-045-207,2025-05-18 18:56,Ritual Kit,1,69.00,Málaga,false,false
+W-11008,LUCÍA MORENO,lucia.moreno43@example.org ,,2025-08-09 12:00,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10874,Elena Castillo, elena.castillo@example.com,,2025-08-07 08:03,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10160,Álvaro Vázquez,ALVARO.VAZQUEZ@EXAMPLE.NET,733 183 463,2026-05-15 09:22,Slow Body Oil 100 ml,1,34.00,Getafe,true,true
+W-10529,Adrian Alonso,adrian.alonso56@example.org,665067596,2024-10-23 22:47,Off-Switch Mist 50 ml,1,16.00,Bilbao,false,false
+W-10708,Iván Domínguez,IVAN.DOMINGUEZ@EXAMPLE.ORG,0034766953916,2026-11-24 15:06,Night Balm 50 ml,1,28.00,Valencia,false,true
+W-10168,Maria Alonso,maria.alonso41@example.net ,781-643-811,2024-11-17 20:56,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10005,Beatriz Prieto,beatriz.prieto83@example.org,+34 700 29 75 79,2024-11-21 12:36,Unplug Shower Oil 200 ml,1,19.00,Barcelona,true,false
+W-11001,Cristina Díaz,cristina.diaz@example.com,,2026-06-24 22:25,Unplug Shower Oil 200 ml,2,38.00,Pozuelo de Alarcón,false,false
+W-10674,Lucia Suarez,lucia.suarez@correo.example ,,2026-02-16 09:04,Ritual Kit,1,69.00,Madrid,true,false
+W-10219,Miriam López, miriam.lopez@example.org,+34 787 59 11 15,2025-09-28 08:27,Slow Body Oil 100 ml,2,68.00,Valencia,false,false
+W-11178,Ruben Gonzalez,ruben.gonzalez@correo.example,0034626772961,2026-08-18 22:08,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10409,Sara Castro,sara.castro43@mail.example,0034678391350,2025-02-20 14:20,Ritual Kit,1,69.00,Barcelona,false,false
+W-11176,Javier Díaz,,0034768507808,2026-12-03 08:29,Ritual Kit,1,69.00,Pozuelo de Alarcón,false,false
+W-10556,marcos martínez, marcos.martinez@example.org,,2026-02-24 13:20,Unplug Shower Oil 200 ml,1,19.00,Getafe,true,false
+W-10436,daniel moreno,daniel.moreno4949.work@correo.example,732 359 770,2026-09-02 22:37,Night Balm 50 ml,1,28.00,Madrid,false,true
+W-10731,julia gonzález,julia.gonzalez90@example.com ,0034622101636,2026-10-13 20:26,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10647,SARA PRIETO,sara.prieto@correo.example ,0034781562699,2026-10-20 14:59,Ritual Kit,1,69.00,Alcalá de Henares,true,false
+W-10394,Victoria Prieto,victoria.prieto@example.net,788-359-044,2024-12-31 12:13,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10259,Laura González,laura.gonzalez@example.com ,720171211,2026-06-12 15:53,Slow Body Oil 100 ml,1,34.00,Valladolid,false,false
+W-10829,NEREA MARTÍN,nerea.martin@mail.example,,2026-10-10 17:29,Slow Body Oil 100 ml,1,34.00,Valladolid,true,false
+W-10054,MARIO JIMÉNEZ,Mario.jimenez@correo.example,788 028 873,2025-05-18 17:29,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10299,María Torres,maria.torres@mail.example ,713-746-269,2025-09-16 23:03,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-11139,Gonzalo Gil,GONZALO.GIL9635.WORK@EXAMPLE.ORG,0034765270663,2026-10-01 13:45,Off-Switch Mist 50 ml,2,32.00,Valladolid,true,true
+W-10392,Marta Méndez, marta.mendez@example.org,,2026-04-05 18:32,Unplug Shower Oil 200 ml,2,38.00,Alcalá de Henares,false,false
+W-10705,Ivan Dominguez,,0034766953916,2026-11-10 17:48,Slow Body Oil 100 ml,1,34.00,Valencia,false,false
+W-11136,Gonzalo Gil,Gonzalo.gil@example.net,0034765270663,2025-09-22 14:00,Ritual Kit,1,69.00,Valladolid,true,false
+W-10189,Patricia Domínguez,patricia.dominguez94@correo.example,780-492-133,2026-07-18 20:06,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10118,Elena Muñoz,elena.munoz4852.work@mail.example,708 300 085,2025-03-12 10:34,Ritual Kit,1,69.00,Pozuelo de Alarcón,true,false
+W-10584,Silvia Méndez,Silvia.mendez@correo.example,675-785-803,2026-07-10 14:25,Slow Body Oil 100 ml,1,34.00,Barcelona,false,true
+W-10172,Tomás Castro,tomas.castro@example.net ,783442736,2026-11-09 12:15,Slow Body Oil 100 ml,1,34.00,Barcelona,true,true
+W-10694,Andres Rubio,ANDRES.RUBIO@EXAMPLE.ORG,0034666133055,2026-10-10 16:03,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10781,Pablo Navarro,PABLO.NAVARRO@EXAMPLE.NET,,2026-10-10 19:28,Ritual Kit,1,69.00,Valencia,true,false
+W-10178,Lucía López,LUCIA.LOPEZ2@EXAMPLE.ORG,703935302,2025-12-05 21:45,Ritual Kit,1,69.00,Madrid,false,false
+W-10831,Nerea Martín,NEREA.MARTIN@MAIL.EXAMPLE,,2026-11-01 16:15,Slow Body Oil 100 ml,1,34.00,Valladolid,true,false
+W-11011,Lucía Moreno,LUCIA.MORENO43@EXAMPLE.ORG,,2025-08-11 22:27,Ritual Kit,1,69.00,Madrid,false,false
+W-10875,Elena Castillo,elena.castillo@example.com ,,2025-09-30 09:33,Ritual Kit,1,69.00,Madrid,true,false
+W-10479,Inés Gutiérrez,ines.gutierrez@mail.example,700 928 503,2025-07-22 12:01,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10105,Andrea Ortiz,ANDREA.ORTIZ@CORREO.EXAMPLE,634-447-120,2026-03-23 12:19,Ritual Kit,1,69.00,Madrid,false,false
+W-11134,Íñigo  Pérez,inigo.perez9203.work@example.org,+34 700 36 76 07,2026-10-05 21:34,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,true
+W-10538,Patricia Hernández,patricia.hernandez@example.org,,2025-07-16 20:20,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10466,Andres Vazquez,,649678453,2026-04-18 08:34,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10825,Nerea Martín,nerea.martin@mail.example ,,2026-06-13 20:39,Off-Switch Mist 50 ml,1,16.00,Valladolid,true,false
+W-10092,raquel romero,raquel.romero@example.com,606 858 943,2025-03-16 10:31,Ritual Kit,1,69.00,Madrid,false,false
+W-10400,Gonzalo Vázquez,gonzalo.vazquez@example.net,,2026-11-20 10:00,Night Balm 50 ml,2,56.00,Valencia,true,false
+W-10354,Natalia Cruz,natalia.cruz82@example.com ,,2026-07-13 21:13,Ritual Kit,1,69.00,Madrid,false,false
+W-11016,Irene Martínez,IRENE.MARTINEZ@EXAMPLE.ORG,758-914-869,2025-12-27 18:06,Night Balm 50 ml,1,28.00,Pozuelo de Alarcón,false,true
+W-10170,Lucía Muñoz,lucia.munoz27@example.net ,652-498-735,2026-08-24 22:47,Slow Body Oil 100 ml,1,34.00,Barcelona,true,false
+W-10520,Laura Guerrero,Laura.guerrero68@mail.example,+34 759 89 48 17,2026-04-21 12:44,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10128,Julia Prieto,julia.prieto@example.com,,2025-10-14 22:03,Off-Switch Mist 50 ml,1,16.00,Madrid,false,false
+W-10590,Julia Martínez,julia.martinez@example.com,+34 649 34 10 23,2026-02-10 15:06,Slow Body Oil 100 ml,1,34.00,Madrid,false,true
+W-11114,GONZALO JIMÉNEZ,gonzalo.jimenez+shop@example.net,774 318 477,2025-10-15 23:42,Unplug Shower Oil 200 ml,1,19.00,Getafe,false,true
+W-10802,Carmen Martinez,carmen.martinez62@example.net,0034744883078,2025-12-30 12:31,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10859,Claudia  Domínguez,claudia.dominguez@example.net,,2026-10-18 15:24,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10987,Andres Santos,andres.santos27@example.com ,,2025-12-26 08:40,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10209,Óscar Núñez,oscar.nunez@example.net,683-123-076,2025-11-15 12:35,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10808,Carmen Martínez,carmen.martinez62@example.net,0034744883078,2026-01-08 22:12,Off-Switch Mist 50 ml,2,32.00,Madrid,false,true
+W-10953,RUBÉN SANTOS,Ruben.santos@example.net,+34 600 19 93 36,2025-07-08 17:19,Slow Body Oil 100 ml,2,68.00,Bilbao,true,false
+W-10948,Rubén Serrano, ruben.serrano@example.net,631-994-688,2026-10-03 08:06,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10980,ÁLVARO GARRIDO,alvaro.garrido@example.org,+34 630 27 23 78,2025-07-06 18:44,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-11101,Natalia Pérez,natalia.perez@mail.example ,0034731579265,2026-01-09 13:33,Slow Body Oil 100 ml,1,34.00,Málaga,true,false
+W-10634,Paula Martínez,Paula.martinez49@example.com,0034640233034,2026-04-05 12:12,Night Balm 50 ml,1,28.00,Getafe,true,false
+W-10480,INÉS GUTIÉRREZ,ines.gutierrez@mail.example,700 928 503,2025-08-29 13:24,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-10163,Alvaro Vazquez,alvaro.vazquez@example.net ,733 183 463,2026-09-23 21:56,Slow Body Oil 100 ml,1,34.00,Getafe,true,false
+W-10859,Claudia  Domínguez,claudia.dominguez@example.net,,2026-10-18 15:24,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10740,Julia Nunez,julia.nunez@example.com,0034627044949,2026-06-01 12:57,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-11169,beatriz díaz,beatriz.diaz69@mail.example,,2026-04-30 11:06,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10692,Andrés Rubio,Andres.rubio@example.org,0034666133055,2026-08-21 09:25,Unplug Shower Oil 200 ml,2,38.00,Madrid,false,false
+W-11055,Inés Prieto,Ines.prieto95@example.com,780-604-607,2025-08-03 14:55,Unplug Shower Oil 200 ml,2,38.00,Bilbao,true,false
+W-10883,ELENA CASTILLO,elena.castillo@example.com,,2026-10-17 17:02,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10062,Tomas Diaz,tomas.diaz@example.net,674-045-207,2025-05-16 20:35,Unplug Shower Oil 200 ml,1,19.00,Málaga,false,false
+W-11209,natalia santos,natalia.santos@example.net,794 754 485,2026-07-08 19:20,Off-Switch Mist 50 ml,1,16.00,Zaragoza,true,false
+W-10419,RUBÉN DOMÍNGUEZ,RUBEN.DOMINGUEZ@EXAMPLE.ORG,,2025-08-10 20:12,Night Balm 50 ml,1,28.00,Barcelona,true,false
+W-10597,Andrea Medina,andrea.medina@example.com,,2025-07-24 20:13,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,true,false
+W-10783,Paula Hernández,PAULA.HERNANDEZ88@MAIL.EXAMPLE,670303182,2024-09-06 11:35,Slow Body Oil 100 ml,1,34.00,Valladolid,false,false
+W-11181,Ruben Gonzalez,,0034626772961,2026-10-13 22:08,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10156,Álvaro Vázquez,,733 183 463,2025-08-08 14:29,Ritual Kit,1,69.00,Getafe,true,true
+W-10869,Elena Castillo,Elena.castillo@example.com,,2024-12-17 18:54,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10565,SERGIO MARTÍN,sergio.martin@example.net ,+34 748 77 87 98,2024-12-27 15:41,Ritual Kit,1,69.00,Valencia,true,false
+W-10117,ELENA MUÑOZ,elena.munoz@mail.example,708 300 085,2024-12-17 23:37,Off-Switch Mist 50 ml,1,16.00,Pozuelo de Alarcón,true,false
+W-10343,Nerea Prieto,NEREA.PRIETO@EXAMPLE.NET,0034772501258,2025-04-28 18:34,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-10252,Laura González, laura.gonzalez@example.com,720171211,2024-09-25 08:28,Slow Body Oil 100 ml,1,34.00,Valladolid,false,false
+W-10019,Andrea Díaz,andrea.diaz@mail.example,744 798 030,2025-07-10 18:04,Night Balm 50 ml,1,28.00,Madrid,false,true
+W-11071,Gonzalo Diaz,gonzalo.diaz@example.net,693-292-069,2025-06-25 23:13,Off-Switch Mist 50 ml,1,16.00,Madrid,true,false
+W-10660,Elena Guerrero,elena.guerrero+shop@example.org ,715 384 020,2026-09-27 12:27,Ritual Kit,2,138.00,Madrid,false,false
+W-10512,Laura Guerrero,LAURA.GUERRERO68@MAIL.EXAMPLE,+34 759 89 48 17,2024-11-15 11:16,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10906,Elena Ramos,elena.ramos@example.org ,711 919 507,2026-03-27 10:12,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10231,Óscar Muñoz,Oscar.munoz@example.com,648 755 895,2025-09-10 09:20,Slow Body Oil 100 ml,2,68.00,Madrid,true,false
+W-10804,Carmen Martinez,carmen.martinez62@example.net,0034744883078,2026-01-07 16:01,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10723,Adrián  Sanz,adrian.sanz@example.com ,,2026-09-07 21:47,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10460,Andrés Vázquez,andres.vazquez98@example.net,649678453,2024-10-18 18:29,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10445,Noelia Rodríguez,NOELIA.RODRIGUEZ@CORREO.EXAMPLE,640-117-033,2025-06-18 19:06,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10028,Inés  Méndez,ines.mendez99@mail.example,766-470-215,2025-03-29 18:21,Unplug Shower Oil 200 ml,1,19.00,Valencia,false,true
+W-11173,Alba Moreno,alba.moreno@example.com ,661-297-050,2026-08-19 22:16,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10682,NATALIA GÓMEZ,natalia.gomez@example.com,,2026-11-25 20:17,Ritual Kit,1,69.00,Sevilla,false,false
+W-10626,Adrián Rubio,adrian.rubio@example.com,603 089 709,2026-12-08 18:12,Off-Switch Mist 50 ml,1,16.00,Pozuelo de Alarcón,true,false
+W-11051,Noelia Munoz,noelia.munoz@mail.example ,+34 758 36 07 38,2025-12-18 18:29,Ritual Kit,1,69.00,Madrid,true,false
+W-10003,Beatriz Prieto,beatriz.prieto83@example.org,+34 700 29 75 79,2024-10-14 13:49,Unplug Shower Oil 200 ml,1,19.00,Barcelona,true,false
+W-10660,Elena Guerrero,elena.guerrero+shop@example.org ,715 384 020,2026-09-27 12:27,Ritual Kit,2,138.00,Madrid,false,false
+W-10380,INÉS NÚÑEZ, ines.nunez32@example.org,0034759072338,2024-09-03 08:01,Unplug Shower Oil 200 ml,2,38.00,Madrid,true,false
+W-10618,ROCÍO HERNÁNDEZ,Rocio.hernandez@example.com,+34 773 52 08 14,2026-11-23 22:31,Unplug Shower Oil 200 ml,2,38.00,Madrid,true,false
+W-10611,MIRIAM CORTÉS,miriam.cortes@example.com,628-260-494,2025-09-13 10:33,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10700,Raquel Núñez,Raquel.nunez@correo.example,760 146 742,2024-12-08 10:02,Slow Body Oil 100 ml,2,68.00,Alcalá de Henares,false,false
+W-10664,Rocio Jimenez,rocio.jimenez@mail.example,,2026-09-03 20:03,Ritual Kit,2,138.00,Madrid,true,false
+W-10741,Oscar Gomez,OSCAR.GOMEZ8@MAIL.EXAMPLE,+34 707 43 66 75,2026-07-11 23:15,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10366,Carmen Núñez,CARMEN.NUNEZ55@CORREO.EXAMPLE,658949397,2026-12-01 17:56,Unplug Shower Oil 200 ml,1,19.00,Pozuelo de Alarcón,true,false
+W-10403,Daniel Serrano,daniel.serrano@correo.example,,2026-09-26 19:39,Ritual Kit,1,69.00,Madrid,true,false
+W-10509,Julia Díaz,Julia.diaz at mail.example,,2025-08-19 08:35,Ritual Kit,1,69.00,Bilbao,true,false
+W-10775,Pablo Navarro,pablo.navarro@example.net,,2026-07-20 17:20,Ritual Kit,1,69.00,Valencia,true,false
+W-10754,Raquel Suárez,Raquel.suarez@example.org,,2025-07-30 10:16,Ritual Kit,1,69.00,Madrid,false,false
+W-10910,Elena  Ramos,elena.ramos@example.org,711 919 507,2026-04-21 20:50,Ritual Kit,1,69.00,Madrid,true,true
+W-11215,Sergio Cortés,sergio.cortes@example.net,+34 637 53 23 88,2026-07-16 15:49,Ritual Kit,1,69.00,Pozuelo de Alarcón,false,true
+W-10936,Daniel Garrido,daniel.garrido@correo.example,,2026-09-26 10:33,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10688,Andres Rubio,andres.rubio@example.org,0034666133055,2026-03-14 08:50,Night Balm 50 ml,2,56.00,Madrid,false,false
+W-11097,Óscar Moreno,oscar.moreno@example.net ,+34 673 52 10 51,2026-10-26 13:49,Slow Body Oil 100 ml,1,34.00,Valencia,true,true
+W-10507,Julia  Díaz,Julia.diaz@mail.example,,2024-12-29 08:37,Slow Body Oil 100 ml,1,34.00,Bilbao,true,false
+W-10997,Cristina Díaz,Cristina.diaz@example.com,,2025-02-01 19:24,Ritual Kit,1,69.00,Pozuelo de Alarcón,false,false
+W-10867,Sara Hernández,sara.hernandez@example.org,+34 631 85 80 75,2026-05-06 11:40,Night Balm 50 ml,1,28.00,Madrid,false,false
+W-10458,Noelia Rodríguez,noelia.rodriguez@correo.example,640-117-033,2026-09-15 13:19,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10385,Ines Nunez,ines.nunez32@example.org,0034759072338,2025-07-10 21:05,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-11188,Rubén Jiménez,RUBEN.JIMENEZ@MAIL.EXAMPLE,639597965,2026-10-25 09:35,Slow Body Oil 100 ml,1,34.00,Bilbao,false,false
+W-10644,Inés Alonso,ines.alonso@mail.example,,2025-12-04 18:55,Ritual Kit,1,69.00,Madrid,true,false
+W-11053,Noelia Muñoz,noelia.munoz@mail.example,+34 758 36 07 38,2026-02-15 14:56,Night Balm 50 ml,1,28.00,Madrid,true,true
+W-11160,NEREA DOMÍNGUEZ,nerea.dominguez@mail.example,,2025-05-25 14:39,Night Balm 50 ml,1,28.00,Madrid,true,false
+W-10748,ELENA IGLESIAS,elena.iglesias@example.org,+34 792 39 74 04,2026-02-23 22:49,Ritual Kit,1,69.00,Madrid,true,true
+W-11152,Miriam Vázquez,miriam.vazquez@mail.example,+34 760 83 19 07,2026-04-25 21:49,Unplug Shower Oil 200 ml,1,19.00,Madrid,false,false
+W-10734,NOELIA GARCÍA,noelia.garcia@example.net,0034683754013,2026-07-07 21:49,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10787,Paula Lozano,PAULA.LOZANO@CORREO.EXAMPLE,,2026-04-07 23:08,Ritual Kit,1,69.00,Madrid,false,false
+W-10594,IRENE DELGADO,Irene.delgado1@mail.example,,2026-02-21 16:24,Night Balm 50 ml,1,28.00,Barcelona,false,false
+W-10888,javier castro,Javier.castro@mail.example,+34 774 22 72 40,2026-11-01 21:50,Off-Switch Mist 50 ml,1,16.00,Zaragoza,true,false
+W-11044,Raquel Méndez,raquel.mendez1148.work@example.com,+34 768 51 25 00,2026-02-11 11:06,Ritual Kit,1,69.00,Madrid,true,false
+W-10944,Rubén Serrano,RUBEN.SERRANO@EXAMPLE.NET,631-994-688,2026-09-02 11:17,Unplug Shower Oil 200 ml,2,38.00,Madrid,true,false
+W-10358,Carmen Nunez,carmen.nunez55@correo.example,658949397,2025-04-22 19:25,Slow Body Oil 100 ml,1,34.00,Pozuelo de Alarcón,true,false
+W-10789,Paula Lozano,PAULA.LOZANO@CORREO.EXAMPLE,,2026-09-28 19:18,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10184,Patricia Domínguez,,780-492-133,2025-07-27 20:11,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10791,Paula Lozano,paula.lozano@correo.example ,,2026-09-28 20:13,Slow Body Oil 100 ml,1,34.00,Madrid,false,false
+W-10441,Gonzalo Lozano,gonzalo.lozano@example.net,,2026-09-22 19:53,Night Balm 50 ml,1,28.00,Pozuelo de Alarcón,true,false
+W-11085,ainhoa lozano,Ainhoa.lozano43@correo.example,+34 678 11 28 38,2024-10-14 23:38,Slow Body Oil 100 ml,1,34.00,Madrid,true,true
+W-10370,Silvia  Ramírez,silvia.ramirez82@example.org,699-796-248,2024-10-24 20:24,Slow Body Oil 100 ml,1,34.00,Madrid,true,false
+W-10678,Irene Prieto,irene.prieto38@example.net ,772-873-929,2025-12-20 12:44,Unplug Shower Oil 200 ml,1,19.00,Pozuelo de Alarcón,false,false
+W-10940,Hugo Rodríguez,hugo.rodriguez@example.com,620 856 685,2026-08-15 13:01,Unplug Shower Oil 200 ml,1,19.00,Madrid,true,false
+W-10124,RAQUEL SANZ,raquel.sanz@example.org,751-542-230,2026-11-05 23:01,Slow Body Oil 100 ml,1,34.00,Málaga,false,false
+W-10543,Ainhoa Marín,Ainhoa.marin@example.com,,2025-05-14 11:59,Unplug Shower Oil 200 ml,1,19.00,Alcalá de Henares,false,false
