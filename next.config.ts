@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
+// Every page reads live data from Supabase, so nothing is cached at build time.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

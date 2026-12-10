@@ -1,26 +1,28 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* QUIETA Cosmetics brand: forest green, cream, amber. Light only: this is an internal tool. */
+@theme {
+  --color-forest: #1e2b25;
+  --color-forest-2: #34432e;
+  --color-cream: #f3efe6;
+  --color-paper: #fbf9f4;
+  --color-line: #e4d5bc;
+  --color-amber: #d9a15b;
+  --color-bronze: #b98949;
+  --color-olive: #5a6b3a;
+  --color-terra: #b4442f;
+  --color-ink: #2f352d;
+  --color-muted: #67755e;
+  --font-serif: Cambria, Georgia, "Times New Roman", serif;
+  --font-sans: "Helvetica Neue", Arial, system-ui, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
 }
+
+h1, h2, h3 { font-family: var(--font-serif); color: var(--color-forest); }
+table { border-collapse: collapse; }
+.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
