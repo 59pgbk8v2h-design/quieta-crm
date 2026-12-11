@@ -113,7 +113,7 @@ export default async function ContactDetail({ params }: { params: Promise<{ id: 
       <Card className="mt-4">
         <h2 className="text-lg">Timeline · every source on one line</h2>
         <table className="mt-2 w-full text-sm">
-          <thead className="text-left text-xs uppercase text-muted"><tr><th className="py-1">Date</th><th>What</th><th>Product</th><th className="text-right">Amount</th><th>Where</th><th>Source id</th></tr></thead>
+          <thead className="text-left text-xs uppercase text-muted"><tr><th className="py-1">Date</th><th>What</th><th>Product</th><th className="text-right">Amount</th><th className="pl-4">Where</th><th>Source id</th></tr></thead>
           <tbody>
             {(timeline ?? []).map((t) => (
               <tr key={t.source_record_id} className="border-t border-line">
@@ -121,7 +121,7 @@ export default async function ContactDetail({ params }: { params: Promise<{ id: 
                 <td>{t.type === "purchase" ? "Purchase" : "Ritual Quiz"}</td>
                 <td>{t.product}</td>
                 <td className="num">{t.amount_eur ? eur(t.amount_eur) : ""}</td>
-                <td>{t.channel === "online" ? "Online shop" : t.channel === "popup" ? "Pop-up stall" : "Website"}</td>
+                <td className="pl-4">{t.channel === "online" ? "Online shop" : t.channel === "popup" ? "Pop-up stall" : "Website"}</td>
                 <td className="font-mono text-xs text-muted">{t.source_record_id}</td>
               </tr>
             ))}

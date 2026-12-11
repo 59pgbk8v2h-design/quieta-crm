@@ -26,6 +26,12 @@ said 5 households were injected and the queue showed 2. Fix: check for the confl
 23:00 the previous day in UTC, and the database works in UTC. Caught by a unit test on the date parser. Fix: store date-only values
 at noon Madrid time.
 
+**Order times slipped two hours, but only on the live site.** The fix above covered date-only values; timestamps with
+a time (`2025-07-22 20:18`) were converted to Madrid time twice, so an evening order showed up the next morning. The local
+test database and the cloud one disagreed on nothing else, so nothing failed: it was spotted by reading one contact's timeline
+next to its raw source row on the deployed site. Fix: read the wall-clock time as Madrid time once, plus a unit test for it,
+then rebuild the resolution from the untouched sources (`supabase/maintenance_reset_resolution.sql`).
+
 **Two platform surprises:** the Next.js 16 starter turns on a new caching mode by default that conflicts with pages that must read
 live data on every request (turned off in `next.config.ts`), and new Supabase projects no longer expose new tables to the API
 automatically (explicit `grant` statements in `supabase/05_security.sql`).

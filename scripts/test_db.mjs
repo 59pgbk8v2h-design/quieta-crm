@@ -26,6 +26,7 @@ const checks = [
   ["norm_name('612 345 678')", null],
   ["parse_source_ts('31/12/2025')::date::text", "2025-12-31"],
   ["parse_source_ts('2025-13-40')", null],
+  ["to_char(parse_source_ts('2025-07-22 20:18') at time zone 'Europe/Madrid', 'YYYY-MM-DD HH24:MI')", "2025-07-22 20:18"],
 ];
 for (const [expr, want] of checks) {
   const got = (await db.query(`select ${expr} v`)).rows[0].v;

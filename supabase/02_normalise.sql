@@ -47,7 +47,7 @@ create or replace function parse_source_ts(raw text) returns timestamptz
 language plpgsql immutable as $$
 begin
   if raw ~ '^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$' then
-    return to_timestamp(raw, 'YYYY-MM-DD HH24:MI') at time zone 'Europe/Madrid';
+    return to_timestamp(raw, 'YYYY-MM-DD HH24:MI')::timestamp at time zone 'Europe/Madrid';   -- wall-clock Madrid time
   elsif raw ~ '^\d{4}-\d{2}-\d{2}$' then
     return (to_date(raw, 'YYYY-MM-DD') + time '12:00') at time zone 'Europe/Madrid';   -- noon: a date-only value never slips to another day
   elsif raw ~ '^\d{2}/\d{2}/\d{4}$' then
