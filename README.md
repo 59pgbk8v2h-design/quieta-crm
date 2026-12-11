@@ -69,6 +69,11 @@ the quiz so quiz people can be linked to stall buyers, and a scheduled daily run
 
 ## Run it yourself
 
+The live site runs on Vercel (project `quieta-crm`) against a Supabase project in West EU, with two environment
+variables: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` (the publishable key, safe in a browser
+because RLS only allows reads). Every push to `main` deploys.
+
+
 1. Create a free Supabase project. In the SQL editor run `supabase/setup_all.sql` (schema, functions, seed data, segments, then one resolution run).
 2. `cp .env.example .env.local` and fill in the project URL and the anon (publishable) key from Project Settings → API. Never commit `.env.local`.
 3. `npm install && npm run dev`. Deploy by importing the repo in Vercel and adding the same two variables.
