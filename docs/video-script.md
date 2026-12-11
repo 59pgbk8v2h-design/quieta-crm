@@ -6,8 +6,8 @@ Share your screen on the live site. Code closed.
 "QUIETA sells body care online, through a quiz on its website and at market stalls. The same customer shows up as three strangers:
 977 source rows, but only 523 people. Without one record, QUIETA can't tell who needs a refill or who it's allowed to email."
 
-**0:20–1:00 · One contact, three sources** (Contacts → open a contact with all three sources, e.g. search for one tagged
-"Online shop · Ritual Quiz · Pop-up stall till")
+**0:20–1:00 · One contact, three sources** (Contacts → search "Miriam" → contact 10042, Miriam Vázquez: quiz in 2024, a
+stall purchase, four online orders)
 "This is one person. Her quiz signup, her online orders and her stall ticket are on one timeline. Down here are the rows exactly as
 each system sent them, and next to each one the rule that joined it: the quiz and the shop by email, the stall by phone."
 
